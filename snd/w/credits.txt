@@ -1,0 +1,75 @@
+Chinese lines: read by volunteers for Mozilla Common Voice 22, CC0 1.0 (public domain). https://commonvoice.mozilla.org
+
+English words: Wikimedia Commons, made by the people named below. Trimmed, levelled and converted; each file stays under the licence shown.
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/   CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/   CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+d82821074a.mp3 | banana | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-banana.ogg
+1ee1432f8c.mp3 | pineapple | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-pineapple.ogg
+45193f9c90.mp3 | watermelon | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-watermelon.ogg
+12774cb41e.mp3 | pancake | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-pancake.ogg
+6210aed7c4.mp3 | hamburger | Speaker: Vealhurl
+Recorder: Vealhurl | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ALL-Q1860_%28eng%29-Vealhurl-hamburger.wav
+710ccf76e9.mp3 | popcorn | Paul2520 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-popcorn.ogg
+424e7ea4eb.mp3 | chocolate | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-chocolate.ogg
+baeacbae74.mp3 | cucumber | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-cucumber.ogg
+1a315a6fab.mp3 | pumpkin | see page | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-pumpkin.ogg
+4c197471b0.mp3 | tomato | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-tomato.ogg
+ac03f24a94.mp3 | potato | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-potato.ogg
+0f5b592c6e.mp3 | broccoli | DroEsperanto | Public domain | https://commons.wikimedia.org/wiki/File%3AEn-us-broccoli.ogg
+6eabf5d9ea.mp3 | elephant | see page | Public domain | https://commons.wikimedia.org/wiki/File%3AEn-us-elephant.ogg
+e8cb7481b6.mp3 | penguin | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-penguin.ogg
+95a898b447.mp3 | kangaroo | No machine-readable author provided. Dean14~commonswiki assu | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-kangaroo.ogg
+0ac3154458.mp3 | octopus | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-octopus.ogg
+7cff72237f.mp3 | hippopotamus | No machine-readable author provided. Xnux assumed (based on | Public domain | https://commons.wikimedia.org/wiki/File%3AEn-us-hippopotamus.ogg
+6dbd4342ca.mp3 | chicken | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-chicken.ogg
+01acccd6a8.mp3 | monkey | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-monkey.ogg
+f855f96b31.mp3 | giraffe | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-giraffe.ogg
+b33538b0bd.mp3 | gorilla | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-gorilla.ogg
+0a3b622606.mp3 | umbrella | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-umbrella.ogg
+881b35d02e.mp3 | pajamas | Speaker: Vealhurl
+Recorder: Vealhurl | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ALL-Q1860_%28eng%29-Vealhurl-pyjamas.wav
+f8a2d09f45.mp3 | toilet | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-toilet.ogg
+e58ab308f0.mp3 | underwear | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-underwear.ogg
+af3d05e9f4.mp3 | pillow | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-pillow.ogg
+261e6d749c.mp3 | volcano | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-volcano.ogg
+8fca966616.mp3 | pirate | Neskaya | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-pirate.ogg
+d3425f0ea9.mp3 | robot | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-robot.ogg
+3a648b5736.mp3 | wizard | DroEsperanto | Public domain | https://commons.wikimedia.org/wiki/File%3AEn-us-wizard.ogg
+aad9f27a9b.mp3 | mermaid | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-mermaid.ogg
+edeba650ec.mp3 | dragon | see page | Public domain | https://commons.wikimedia.org/wiki/File%3AEn-us-dragon.ogg
+3cc1128842.mp3 | ghost | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-ghost.ogg
+a68fac995f.mp3 | birthday | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-birthday.ogg
+2834323aa1.mp3 | karaoke | Speaker: Vealhurl
+Recorder: Vealhurl | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ALL-Q1860_%28eng%29-Vealhurl-karaoke.wav
+02e8ff5780.mp3 | yoga | Sylvanmoon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-yoga.ogg
+57c1c9b95a.mp3 | bicycle | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-bicycle.ogg
+8839411a4a.mp3 | grandmother | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-grandmother.ogg
+508c4730b0.mp3 | holiday | Neskaya | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-holiday.ogg
+658282644a.mp3 | sausage | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-sausage.ogg
+16d7b1855f.mp3 | sandwich | No machine-readable author provided. Rappo assumed (based on | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-sandwich.ogg
+e8602c4c01.mp3 | mushroom | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-mushroom.ogg
+38381f8131.mp3 | mosquito | see page | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-mosquito.ogg
+ab239c6376.mp3 | jellyfish | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-jellyfish.ogg
+69905cde35.mp3 | crocodile | Speaker: Vealhurl
+Recorder: Vealhurl | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ALL-Q1860_%28eng%29-Vealhurl-crocodile.wav
+465e7e3f8f.mp3 | turkey | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-turkey.ogg
+a944085141.mp3 | alligator | Andrevan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-alligator.ogg
+bc32738c80.mp3 | belly | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-belly.ogg
+66f004fccc.mp3 | guitar | No machine-readable author provided. TheDaveRoss assumed (based on copyright claims). | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-guitar.ogg
+bb9f90e7cb.mp3 | airplane | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-airplane.ogg
+0ee836358b.mp3 | parachute | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-parachute.ogg
+c3d138adfd.mp3 | banjo | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-banjo.ogg
+e452a471ca.mp3 | ladybug | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-ladybug.ogg
+6efeec8c9e.mp3 | snowman | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-snowman.ogg
+d75289da01.mp3 | sneeze | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-sneeze.ogg
+5678e6eafc.mp3 | tornado | Sylvanmoon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-tornado.ogg
+17b016b8c6.mp3 | zucchini | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-zucchini.ogg
+a98a5d1348.mp3 | haircut | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-haircut.ogg
+4f865f4cee.mp3 | armpit | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-armpit.ogg
+98b8eda422.mp3 | diaper | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-diaper.ogg
+43a2dc806f.mp3 | lobster | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-lobster.ogg
+600b317de0.mp3 | doughnut | Sylvanmoon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-donut.ogg
+acff76fe20.mp3 | lipstick | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-lipstick.ogg
+ddd46cb12e.mp3 | ninja | Sylvanmoon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-ninja.ogg
+8af59c2a15.mp3 | balloon | Dvortygirl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File%3AEn-us-balloon.ogg
+aeb1ff4d99.mp3 | armadillo | Doughaque | Public domain | https://commons.wikimedia.org/wiki/File%3AEn-us-armadillo.ogg
